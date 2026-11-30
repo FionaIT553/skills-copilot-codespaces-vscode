@@ -1,0 +1,11 @@
+{
+  "name": "GitHub Copilot Skills",
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "GitHub.copilot",
+        "GitHub.copilot-chat"
+      ]
+    }
+  }
+}
